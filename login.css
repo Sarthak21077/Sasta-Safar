@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f8;
+}
+
+/* Main Container */
+
+.login-container {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login Box */
+
+.login-box {
+    width: 380px;
+    background-color: white;
+
+    padding: 35px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo / Website Name */
+
+.login-box h1 {
+    text-align: center;
+    color: #1677ff;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Login Heading */
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+/* Input */
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+/* Message Box */
+
+.message-box {
+    margin-bottom: 18px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+    display: none;
+}
+
+.message-box.error {
+    display: block;
+    background-color: #ffe6e6;
+    color: #d8000c;
+    border: 1px solid #ffb3b3;
+}
+
+.message-box.success {
+    display: block;
+    background-color: #e6ffed;
+    color: #2e7d32;
+    border: 1px solid #b7eb8f;
+}
+
+/* Remember Me */
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+.remember input {
+    width: auto;
+}
+
+/* Show Password */
+
+.show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: -8px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+}
+
+.show-password input {
+    width: auto;
+    cursor: pointer;
+}
+
+.show-password label {
+    font-weight: normal;
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+/* Login Button */
+
+button {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #1677ff;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d5dcc;
+}
+
+/* Links */
+
+.forgot {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-home {
+    text-align: center;
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+a {
+    color: #1677ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

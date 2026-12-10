@@ -1,0 +1,201 @@
+/* =========================
+   LOGIN & SIGNUP STYLES
+   Scoped from original login.css & signup.css
+========================= */
+
+.auth-page {
+  background-color: #f4f7f8;
+  min-height: calc(100vh - 180px);
+}
+
+.login-container,
+.signup-container {
+  width: 100%;
+  min-height: calc(100vh - 180px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 15px;
+}
+
+.login-box {
+  width: 380px;
+  max-width: 100%;
+  background-color: white;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.signup-box {
+  width: 400px;
+  max-width: 100%;
+  background-color: white;
+  padding: 35px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.login-box h1,
+.signup-box h1 {
+  text-align: center;
+  color: #1677ff;
+  margin-bottom: 5px;
+}
+
+.login-box .tagline,
+.signup-box .tagline {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.login-box h2,
+.signup-box h2 {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.login-box label,
+.signup-box label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.login-box input[type="text"],
+.login-box input[type="email"],
+.login-box input[type="password"],
+.signup-box input[type="text"],
+.signup-box input[type="email"],
+.signup-box input[type="tel"],
+.signup-box input[type="password"],
+.signup-box select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  background-color: white;
+}
+
+.login-box input:focus,
+.signup-box input:focus,
+.signup-box select:focus {
+  outline: none;
+  border-color: #1677ff;
+}
+
+.auth-page .message-box {
+  margin-bottom: 18px;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.auth-page .message-box.error {
+  display: block;
+  background-color: #ffe6e6;
+  color: #d8000c;
+  border: 1px solid #ffb3b3;
+}
+
+.auth-page .message-box.success {
+  display: block;
+  background-color: #e6ffed;
+  color: #2e7d32;
+  border: 1px solid #b7eb8f;
+}
+
+.auth-page .show-password {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: -8px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+
+.auth-page .show-password input {
+  width: auto;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.auth-page .show-password label {
+  font-weight: normal;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.auth-page .remember,
+.auth-page .terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.auth-page .remember input,
+.auth-page .terms input {
+  width: auto;
+  margin-bottom: 0;
+}
+
+.auth-page .terms label {
+  margin-bottom: 0;
+  font-weight: normal;
+}
+
+.login-box button[type="submit"],
+.signup-box button[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #1677ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-box button[type="submit"]:hover,
+.signup-box button[type="submit"]:hover {
+  background-color: #0d5dcc;
+}
+
+.login-box button[type="submit"]:disabled,
+.signup-box button[type="submit"]:disabled {
+  background-color: #8bb9ff;
+  cursor: not-allowed;
+}
+
+.login-box .forgot,
+.login-box .signup-link,
+.signup-box .login-link,
+.auth-page .back-home {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.auth-page a {
+  color: #1677ff;
+  text-decoration: none;
+}
+
+.auth-page a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-box,
+  .signup-box {
+    padding: 25px;
+  }
+}
